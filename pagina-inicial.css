@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&family=Inter:wght@400;500&family=Sora:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.banner {
+    display: flex;
+    height: 400px;
+    background-color: #0a1133;
+    color: white;
+    overflow: hidden;
+}
+
+.conteudo-banner {
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+.imagem-capa {
+    width: 75%;
+    object-fit: cover;
+    filter: brightness(0.7);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.notícia-destaque {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    width: 60%;
+
+}
+
+.notícia-destaque h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.painel-resumo-noticia-principal {
+    width: 25%;
+    background-color: #f3e5ab;
+    color: #333;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.tag-noticia-principal {
+    background: white;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: medium;
+    align-self: flex-start;
+    margin-bottom: 20px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    border-radius: 10px;
+}
+
+.resumo-noticia-principal {
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: left;
+    font-family: "Inter", sans-serif;
+    font-weight: medium;
+}
+
+.informacoes-painel-noticia-principal {
+    margin-top: auto;
+    font-size: 12px;
+    text-align: right;
+    font-family: "Sora", sans-serif;
+    font-weight: bold;
+}
+
+.navegacao-principal {
+    background-color: #0a1133;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    justify-content: space-between;
+}
+
+.links-navegacao {
+    gap: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.logo-multiverso {
+    width: 99px;
+    cursor: pointer;
+}
+
+.links-navegacao a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.home:hover {
+    color: #00D4FF;
+}
+
+.noticias:hover {
+    color: #3AA8FF;
+}
+
+.games:hover {
+    color: #9D4EDD;
+}
+
+.cinema-series:hover {
+    color: #FF2E88;
+}
+
+.animes:hover {
+    color: #FF66C4;
+}
+
+.quadrinhos:hover {
+    color: #FFD500;
+}
+
+.tecnologia:hover {
+    color: #00F5D4;
+}
+
+.comunidade:hover {
+    color: #39FF88;
+}
+
+.icone-lupa {
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+}
+
+.secao-noticias {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.grade-noticias {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.noticia {
+    display: flex;
+    flex-direction: column;
+}
+
+.imagem-noticia {
+    width: 100%;
+    height: 90px;
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.imagem-noticia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.titulo-noticia {
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.destaque {
+    grid-column: span 2;
+}
+
+.destaque .imagem-noticia {
+    height: 180px;
+}
+
+.destaque .titulo-noticia {
+    background: #1B1F4B;
+    padding: 10px;
+    border-radius: 0 0 10px 10px;
+    color: rgb(255, 255, 255);
+}
+
+.pequena .imagem-noticia {
+    height: 70px;
+}
+
+.noticia:hover {
+    transform: translateY(-4px);
+    transition: 0.2s;
+}
+
+.imagem-noticia::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    pointer-events: none;
+}
+
+.titulo-noticia {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+.secao-categorias {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.grade-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.titulo-categoria {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.games {
+    color: #7B2FF7;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.animes {
+    color: #FF4FD8;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.cinema {
+    color: #FF2F6D;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.noticia-destaque {
+    margin-bottom: 20px;
+
+}
+.noticia-destaque:hover {
+    transform:translateX(4px);
+    transition: 0.4s;
+}
+
+
+.imagem-destaque {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lista-noticias {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.noticia-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.noticia-item img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.noticia-item p {
+    font-size: 13px;
+}
+
+.noticia-item:hover {
+    transform: translateX(4px);
+    transition: 0.2s;
+}
+
+
+
+
+
+
+
+
+.rodape{
+background:#1B1F4B;
+color:white;
+padding:30px 20px;
+}
+
+.conteudo-rodape{
+max-width:1200px;
+margin:auto;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.marca-rodape img{
+height:60px;
+}
+
+.copyright{
+font-size:14px;
+}
+
+.redes-sociais{
+text-align:right;
+}
+
+.redes-sociais h3{
+margin-bottom:10px;
+font-size:18px;
+}
+
+.icones-redes{
+display:flex;
+gap:10px;
+justify-content:flex-end;
+}
+
+.icone-rede{
+width:40px;
+height:40px;
+background:#7B2FF7;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+transition:0.2s;
+}
+
+.icone-rede img{
+width:20px;
+height:20px;
+}
+
+.icone-rede:hover{
+background:#00D4FF;
+}
+
+.links-rodape{
+max-width:1200px;
+margin:20px auto 0 auto;
+text-align:center;
+font-size:14px;
+}
+
+.links-rodape a{
+color:white;
+text-decoration:none;
+margin:0 5px;
+}
+
+.links-rodape a:hover{
+text-decoration:underline;
+}
+
+.links-rodape span{
+margin:0 5px;
+}

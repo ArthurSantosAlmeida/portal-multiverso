@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&family=Inter:wght@400;500&family=Sora:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navegacao-principal {
+    background-color: #0a1133;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    justify-content: space-between;
+
+}
+
+.links-navegacao {
+    gap: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.logo-multiverso {
+    width: 99px;
+    height: auto;
+    cursor: pointer;
+}
+
+.links-navegacao a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.home:hover {
+    color: #00D4FF;
+}
+
+.noticias:hover {
+    color: #3AA8FF;
+}
+
+.games:hover {
+    color: #9D4EDD;
+}
+
+.cinema-series:hover {
+    color: #FF2E88;
+}
+
+.animes:hover {
+    color: #FF66C4;
+}
+
+.quadrinhos:hover {
+    color: #FFD500;
+}
+
+.tecnologia:hover {
+    color: #00F5D4;
+}
+
+.comunidade:hover {
+    color: #39FF88;
+}
+
+.icone-lupa {
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+}
+
+
+
+
+.pagina-noticia {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    font-family: "Inter", sans-serif;
+    color: #111;
+}
+
+.categoria-noticia {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.linha-categoria {
+    width: 4px;
+    height: 18px;
+    background: #7B2FF7;
+    display: inline-block;
+    border-radius: 10%;
+}
+
+.nome-categoria {
+    color: #7B2FF7;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.titulo-principal {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+h2{
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.informacoes-noticia {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: #666;
+    font-family: "Sora", sans-serif;
+}
+
+.texto-noticia{
+    font-family: "Inter", sans-serif;
+}
+
+.autor{
+    font-family: "Sora", sans-serif;
+}
+
+.data{
+    font-family: "Sora", sans-serif;
+}
+
+.texto-compartilhar {
+    font-family: "Sora", sans-serif;
+}
+
+.compartilhar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icones-compartilhar {
+    display: flex;
+    gap: 8px;
+}
+
+.icones-compartilhar img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.8;
+    transition: 0.2s;
+    background-color: black;
+    border-radius: 20%;
+    padding: 1px;
+}
+
+.icones-compartilhar img:hover {
+    opacity: 1;
+}
+
+.linha-divisoria {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+.corpo-noticia h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+.corpo-noticia p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+.rodape {
+    background: #1B1F4B;
+    color: white;
+    padding: 30px 20px;
+}
+
+.conteudo-rodape {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.marca-rodape img {
+    height: 60px;
+}
+
+.copyright {
+    font-size: 14px;
+}
+
+.redes-sociais {
+    text-align: right;
+}
+
+.redes-sociais h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.icones-redes {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.icone-rede {
+    width: 40px;
+    height: 40px;
+    background: #7B2FF7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.icone-rede img {
+    width: 20px;
+    height: 20px;
+}
+
+.icone-rede:hover {
+    background: #00D4FF;
+}
+
+.links-rodape {
+    max-width: 1200px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+    font-size: 14px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.links-rodape a:hover {
+    text-decoration: underline;
+}
+
+.links-rodape span {
+    margin: 0 5px;
+}
